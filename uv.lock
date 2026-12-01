@@ -9,7 +9,7 @@ resolution-markers = [
 
 [[package]]
 name = "ananke-plexus"
-version = "0.3.24"
+version = "0.3.46"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -22,9 +22,9 @@ dependencies = [
     { name = "rich" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3c/f1/934a31b8f17a24c61278541d36380c152864ae96d8a834825dc9e6f17266/ananke_plexus-0.3.24.tar.gz", hash = "sha256:459c0489c2ed395080463a31571c4195bd8c2373224fe9ab72e8943b966a8ccb", size = 7888399, upload-time = "2026-11-05T04:35:57.009Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bd/76/5f0a3f7467fa5b98155a6ebf700c89a1b1bd6f2477fea2a09624668195fe/ananke_plexus-0.3.46.tar.gz", hash = "sha256:2ada1996db202bf8c9a12f490f59388d7e23a4b43524fb1594e552ceebac4806", size = 7079920, upload-time = "2026-11-24T18:59:50.664Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4d/8a/a4f1c939f4dcf4709f997bb27a8cb16d4ff501790c42f14bad194e0d1b99/ananke_plexus-0.3.24-py3-none-any.whl", hash = "sha256:6afa4b6c7affc055828c5e6b126bf20743b1b60e9ebb91f74f6191d19719aa40", size = 4930866, upload-time = "2026-11-05T04:35:54.956Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/74/ac3069b929f29e20a99c9712dbf110159f9012af5a1863e293d57f77de4a/ananke_plexus-0.3.46-py3-none-any.whl", hash = "sha256:882ebebcd1102085c80de64815a63a05bed5feac3fbd47770d02354ee3d3cf8a", size = 4148293, upload-time = "2026-11-24T18:59:48.814Z" },
 ]
 
 [[package]]
